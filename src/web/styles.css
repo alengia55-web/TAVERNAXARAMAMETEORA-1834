@@ -489,7 +489,6 @@
 /* Navigation solid background - Dark wood for clear visibility */
 .nav-solid-bg {
   background: linear-gradient(180deg, #3A322C 0%, #2D2620 100%);
-  position: relative;
 }
 .nav-solid-bg::before {
   content: '';
